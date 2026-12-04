@@ -232,3 +232,6 @@ jest_0/
 .local/
 
 .connect/
+
+# Tracked placeholder env so connect validate can build mc-app
+!mc-app/.env
