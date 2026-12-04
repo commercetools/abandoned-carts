@@ -101,7 +101,8 @@
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
     "immutable": "^4.3.9",
-    "dompurify": "^3.4.17"
+    "dompurify": "^3.4.17",
+    "websocket-driver": "^0.8.3"
   },
   "license": "MIT"
 }
